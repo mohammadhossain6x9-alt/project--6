@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ninja Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      background-image: url(naruto\ web.png);
+       background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-position: center ;
+      color: #fff;
+      font-family: "Poppins", sans-serif;
+    }
+
+    .gallery-section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .gallery-section h1 {
+        display: inline-block;
+        padding: 10px 25px;
+        box-shadow: 0 0 10px rgba(255, 136, 0, 0.5);
+      background: white;
+      border: 1px solid red;
+      border-radius: 8px;
+      color: #ffae00;
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+      text-shadow: 2px 2px 6px #000;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .ninja-card {
+      background: rgba(255, 255, 255, 0.1);
+      border: 2px solid #ffae00;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .ninja-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px #ff0000;
+    }
+
+    .ninja-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .ninja-name {
+      padding: 10px;
+      font-size: 1.1rem;
+      color: #fff;
+      background: #ff8800;
+    }
+    /* FOOTER */
+footer {
+  background-color: #ff7b00;
+  padding: 20px 0;
+  color: #000000;
+  text-align: center;
+  box-shadow: 0 -4px 8px rgba(0,0,0,0.3);
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ff0000;
+}
+
+.footer-info p {
+  margin: 3px 0;
+}
+
+.footer-info a {
+  color: #000000;
+  text-decoration: underline;
+}
+
+.footer-credit {
+  font-weight: bold;
+  font-size: 0.9rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.4);
+  padding-top: 8px;
+}
+/* Tablet & Mobile */
+@media (max-width: 1024px) {
+  .hero {
+    flex-direction: column;
+    padding: 50px 20px;
+    gap: 30px;
+  }
+
+  .hero-text {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .hero-profiles {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .ninja img,
+  .ninja iframe,
+  .ninja audio {
+    width: 120px;
+    height: 120px;
+  }
+
+  .header-text h1 {
+    font-size: 2rem;
+  }
+
+  .header-text p {
+    font-size: 1rem;
+  }
+
+  .notice-board {
+    padding: 30px 10px;
+  }
+
+  .notice-board h2 {
+    font-size: 1.5rem;
+  }
+
+  .notice p {
+    font-size: 0.9rem;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .search-box input {
+    width: 100px;
+  }
+}
+/* Hamburger icon */
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  color: #000;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Checkbox hidden */
+#menu-toggle {
+  display: none;
+}
+
+/* Hamburger icon */
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  color: #000;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Checkbox hidden */
+#menu-toggle {
+  display: none;
+}
+
+/* Responsive sidebar for mobile */
+@media (max-width: 768px) {
+  .navbar {
+    position: relative;
+    flex-wrap: wrap;
+  }
+
+  .menu-icon {
+    display: block;
+    position: absolute;
+    right: 20px;
+    top: 25px;
+    z-index: 1001;
+  }
+
+  /* Hide nav-links by default */
+  .nav-links {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    right: -100%;
+    background: #f76f00;
+    width: 60%;
+    height: calc(100vh - 70px);
+    padding-top: 20px;
+    transition: right 0.3s ease;
+    border-left: 2px solid #000;
+    box-shadow: -4px 0 10px rgba(0,0,0,0.4);
+    z-index: 1000;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 15px 20px;
+    border-bottom: 1px solid rgba(0,0,0,0.2);
+    font-size: 18px;
+  }
+
+  /* Show nav-links when checkbox is checked */
+  #menu-toggle:checked ~ .nav-links {
+    right: 0;
+  }
+
+  /* Search box position */
+  .search-box {
+    width: 100%;
+    justify-content: center;
+    margin-top: 15px;
+  }
+}
+  </style>
+</head>
+<body>
+<nav class="navbar">
+  <div class="logo">
+    <img src="pngegg.png" alt="Logo">
+  </div>
+
+  <!-- Hamburger icon -->
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <div class="search-box">
+    <input type="text" placeholder="Search...">
+    <button>Search</button>
+  </div>
+</nav>
+  <section class="gallery-section">
+    <h1>Ninja Profiles</h1>
+
+    <div class="gallery-grid">
+      <div class="ninja-card">
+        <img src="gallery 1.jpg" alt="Naruto">
+        <div class="ninja-name">Naruto Uzumaki</div>
+      </div>
+
+      <div class="ninja-card">
+        <img src="gallery 4.jpg" alt="Sasuke">
+        <div class="ninja-name">Sasuke Uchiha</div>
+      </div>
+
+      <div class="ninja-card">
+        <img src="gallery 2.png" alt="Itachi">
+        <div class="ninja-name">Itachi Uchiha</div>
+      </div>
+
+      <div class="ninja-card">
+        <img src="gallery 3.jpg" alt="Kakashi">
+        <div class="ninja-name">Kakashi Hatake</div>
+      </div>
+
+      <div class="ninja-card">
+        <img src="gallery 6.jpg" alt="Sakura">
+        <div class="ninja-name">Sakura Haruno</div>
+      </div>
+
+      <div class="ninja-card">
+        <img src="gallery 5.jpg" alt="Obito">
+        <div class="ninja-name">Obito Uchiha</div>
+      </div>
+
+      <div class="ninja-card">
+        <img src="gallery 7.jpeg" alt="Gaara">
+        <div class="ninja-name">Gaara</div>
+      </div>
+
+      <div class="ninja-card">
+        <img src="gallery 9.jpeg" alt="Madara">
+        <div class="ninja-name">Madara Uchiha</div>
+      </div>
+
+      <div class="ninja-card">
+        <img src="gallery 10.jpeg" alt="Hinata">
+        <div class="ninja-name">Hinata Hyuga</div>
+      </div>
+
+      <div class="ninja-card">
+        <img src="gallery 8.jpeg" alt="Minato">
+        <div class="ninja-name">Minato Namikaze</div>
+      </div>
+      <div class="ninja-card">
+      <img src="gallery 11.jpeg" alt="Jiraiya">
+      <div class="ninja-name">Jiraiya</div>
+    </div>
+    <div class="ninja-card">
+      <img src="gallery 12.jpeg" alt="Tsunade 106">
+      <div class="ninja-name">Tsunade 106</div>
+    </div>
+    <div class="ninja-card">
+      <img src="gallery 13.jpeg" alt="Pain">
+      <div class="ninja-name">Pain (Nagato)</div>
+    </div>
+    <div class="ninja-card">
+      <img src="gallery 14.jpeg" alt="Shikamaru Nara">
+      <div class="ninja-name">Shikamaru Nara</div>
+    </div>
+    <div class="ninja-card">
+      <img src="gallery 15.jpeg" alt="Neji Hyuga">
+      <div class="ninja-name">Neji Hyuga</div>
+    </div>
+    <div class="ninja-card">
+      <img src="gallery 16.jpeg" alt="Rock Lee">
+      <div class="ninja-name">Rock Lee</div>
+    </div>
+    <div class="ninja-card">
+      <img src="gallery 17.jpeg" alt="Orochimaru">
+      <div class="ninja-name">Orochimaru</div>
+    </div>
+    <div class="ninja-card">
+      <img src="gallery 18.jpeg" alt="Kiba Inuzuka">
+      <div class="ninja-name">Kiba Inuzuka</div>
+    </div>
+    <div class="ninja-card">
+      <img src="gallery 19.jpeg" alt="Sai">
+      <div class="ninja-name">Sai</div>
+    </div>
+    <div class="ninja-card">
+      <img src="gallery 20.jpeg" alt="Temari">
+      <div class="ninja-name">Temari</div>
+    </div>
+  </div>
+    </div>
+  </section>
+<footer>
+  <div class="footer-container">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+
+    <div class="footer-info">
+      <p>Email: <a href="mailto:narutofan@konoha.com">mohammadhossain6x9@gmail.com</a></p>
+      <p>Phone: <a href="tel:+880123456789">01784829135</a></p>
+    </div>
+  </div>
+
+  <p class="footer-credit">© 2025 Mohammad Sultan Hossain. All Rights Reserved.</p>
+</footer>
+</body>
+</html>

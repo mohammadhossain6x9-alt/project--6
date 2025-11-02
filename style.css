@@ -1,0 +1,475 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/*BODY*/
+body {
+  background-color: #111;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+/*Header base setup */
+.auto-slider-header {
+  position: relative;
+  width: 100%;
+  height: 65vh;
+  overflow: hidden;
+}
+
+/*slides*/
+.slider-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  animation: bgSlide 10s infinite;
+  filter: brightness(70%);
+}
+
+/* Text */
+.header-text {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  text-align: center;
+  top: 50%;
+  transform: translateY(-50%);
+  text-shadow: 2px 2px 5px #000;
+}
+
+.header-text h1 {
+  font-size: 2.5rem;
+  color: #ffae00;
+}
+
+.header-text p {
+  font-size: 1.2rem;
+}
+
+@keyframes bgSlide {
+  0%, 33% {
+    background-image: url("itachi.1.jpg");
+  }
+  34%, 66% {
+    background-image: url("sasuke.1.jpg");
+  }
+  67%, 100% {
+    background-image: url("naruto.1.jpg");
+  }
+}
+
+
+/* NAVIGATION */
+.navbar {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  background-color: #f76f00;
+  background-repeat: no-repeat;
+  padding: 10px 30px;
+}
+
+.logo img {
+  height:75px;
+  width: auto;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #f30000;
+}
+
+/* Search bar */
+.search-box {
+  display: flex;
+  justify-content: flex-end;
+  align-items: baseline;
+  gap: 5px;
+}
+
+.search-box input {
+  width: 150px;
+  max-width: 70vh;
+  height: 30px;
+  background: rgb(245, 245, 245);
+  border: 2px solid rgb(0, 0, 0);
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+.search-box input:hover{
+  background: linear-gradient(90deg, white, rgb(255, 0, 0));
+    color: rgb(0, 0, 0);
+}
+
+.search-box button {
+  padding: 6px 10px;
+  border: none;
+  background:rgb(0, 0, 0);
+ font-weight: bold;
+ color: #ff7b00;
+ border: 1px solid rgb(255, 255, 255);
+  border-radius:0 5px 5px 0;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.search-box button:hover {
+ background: linear-gradient(90deg, white, rgb(248, 6, 6));
+    color: rgb(0, 0, 0);
+}
+/* hero */
+/* NOTICE BOARD */
+.notice-board {
+  background: #ff9100;
+  padding: 50px 20px;
+  text-align: center;
+  color: #fff;
+  position: relative;
+  border: 2px solid red;
+}
+
+.notice-board h2 {
+  position: relative;
+  z-index: 2;
+  font-size: 2rem;
+  color: #ffae00;
+  text-shadow: 2px 2px 5px #000;
+  margin-bottom: 25px;
+}
+
+.notice-container {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.notice {
+  background: rgba(253, 2, 2, 0.1);
+  border-left: 4px solid #000000;
+  padding: 15px 20px;
+  border-radius: 8px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.notice:hover {
+  transform: scale(1.03);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.notice h3 a {
+
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.notice h3 a:hover{
+  color:red ;
+  text-decoration: underline;
+}
+
+.notice p {
+  color: #000000;
+  font-size: 1rem;
+}
+
+ .hero {
+  background: url(naruto\ web.png) center/cover no-repeat;
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 60px;
+  gap: 40px;
+}
+
+.hero-text {
+  max-width: 80%;
+  text-align: left;
+}
+
+.hero-text h2 {
+  font-size: 2.5rem;
+  color: #ffae00;
+  text-shadow: 2px 2px 8px #000;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  line-height: 1.5;
+  color: #fff;
+  background: rgba(0,0,0,0.5);
+  padding: 10px 15px;
+  border-radius: 10px;
+}
+
+/* profiles */
+.hero-profiles {
+  display: flex;
+ flex-direction: column;
+  gap: 20px;
+  justify-content:center;
+  align-items: center;
+}
+
+.ninja {
+  text-align: center;
+  color: #ffae00;
+  transition: transform 0.3s;
+}
+
+.ninja img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 3px solid #ffae00;
+  box-shadow: 0 0 15px rgba(255, 140, 0, 0.7);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.ninja iframe{
+   width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 3px solid #ffae00;
+  box-shadow: 0 0 15px rgba(255, 140, 0, 0.7);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.ninja audio{
+  object-fit: cover;
+  border: 3px solid #ffae00;
+  box-shadow: 0 0 15px rgba(255, 140, 0, 0.7);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.ninja p {
+  margin-top: 6px;
+  font-weight: bold;
+  text-shadow: 1px 1px 3px #000;
+}
+
+/* Hover glow effect */
+.ninja:hover img {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgb(255, 0, 0);
+}
+.ninja:hover iframe{
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgb(255, 0, 0)
+}
+.ninja:hover audio{
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgb(255, 0, 0)
+} 
+
+/* FOOTER */
+footer {
+  background-color: #ff7b00;
+  padding: 20px 0;
+  color: #000000;
+  text-align: center;
+  box-shadow: 0 -4px 8px rgba(0,0,0,0.3);
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ff0000;
+}
+
+.footer-info p {
+  margin: 3px 0;
+}
+
+.footer-info a {
+  color: #000000;
+  text-decoration: underline;
+}
+
+.footer-credit {
+  font-weight: bold;
+  font-size: 0.9rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.4);
+  padding-top: 8px;
+}
+/* Responsive Design */
+
+/* Tablet & Mobile */
+@media (max-width: 1024px) {
+  .hero {
+    flex-direction: column;
+    padding: 50px 20px;
+    gap: 30px;
+  }
+
+  .hero-text {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .hero-profiles {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .ninja img,
+  .ninja iframe,
+  .ninja audio {
+    width: 120px;
+    height: 120px;
+  }
+
+  .header-text h1 {
+    font-size: 2rem;
+  }
+
+  .header-text p {
+    font-size: 1rem;
+  }
+
+  .notice-board {
+    padding: 30px 10px;
+  }
+
+  .notice-board h2 {
+    font-size: 1.5rem;
+  }
+
+  .notice p {
+    font-size: 0.9rem;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .search-box input {
+    width: 100px;
+  }
+}
+/* Hamburger icon */
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  color: #000;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Checkbox hidden */
+#menu-toggle {
+  display: none;
+}
+
+/* Hamburger icon */
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  color: #000;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Checkbox hidden */
+#menu-toggle {
+  display: none;
+}
+
+/* Responsive sidebar for mobile */
+@media (max-width: 768px) {
+  .navbar {
+    position: relative;
+    flex-wrap: wrap;
+  }
+
+  .menu-icon {
+    display: block;
+    position: absolute;
+    right: 20px;
+    top: 25px;
+    z-index: 1001;
+  }
+
+  /* Hide nav-links by default */
+  .nav-links {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    right: -100%;
+    background: #f76f00;
+    width: 60%;
+    height: calc(100vh - 70px);
+    padding-top: 20px;
+    transition: right 0.3s ease;
+    border-left: 2px solid #000;
+    box-shadow: -4px 0 10px rgba(0,0,0,0.4);
+    z-index: 1000;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 15px 20px;
+    border-bottom: 1px solid rgba(0,0,0,0.2);
+    font-size: 18px;
+  }
+
+  /* Show nav-links when checkbox is checked */
+  #menu-toggle:checked ~ .nav-links {
+    right: 0;
+  }
+
+  /* Search box position */
+  .search-box {
+    width: 100%;
+    justify-content: center;
+  }
+}

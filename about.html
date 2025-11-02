@@ -1,0 +1,301 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us</title>
+  <link rel="stylesheet" href="style.css"> 
+  <style>
+    body{
+        background-image: url(naruto\ web.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-position: center ;
+    }
+    .about-container {
+      max-width: 900px;
+      margin: 60px auto;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .about-container h1 {
+      color: #ff8800;
+      margin-bottom: 20px;
+    }
+
+    .about-container p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #ffffff;
+    }
+h2{ align-items: center;
+    background: rgb(255, 123, 0);
+    border: 2px solid orange;
+    border-radius: 8px;
+    color: red
+
+    }
+    /* FOOTER */
+footer {
+  background-color: #ff7b00;
+  padding: 20px 0;
+  color: #000000;
+  text-align: center;
+  box-shadow: 0 -4px 8px rgba(0,0,0,0.3);
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ff0000;
+}
+
+.footer-info p {
+  margin: 3px 0;
+}
+
+.footer-info a {
+  color: #000000;
+  text-decoration: underline;
+}
+
+.footer-credit {
+  font-weight: bold;
+  font-size: 0.9rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.4);
+  padding-top: 8px;
+}
+/* Tablet & Mobile */
+@media (max-width: 1024px) {
+  .hero {
+    flex-direction: column;
+    padding: 50px 20px;
+    gap: 30px;
+  }
+
+  .hero-text {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .hero-profiles {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .ninja img,
+  .ninja iframe,
+  .ninja audio {
+    width: 120px;
+    height: 120px;
+  }
+
+  .header-text h1 {
+    font-size: 2rem;
+  }
+
+  .header-text p {
+    font-size: 1rem;
+  }
+
+  .notice-board {
+    padding: 30px 10px;
+  }
+
+  .notice-board h2 {
+    font-size: 1.5rem;
+  }
+
+  .notice p {
+    font-size: 0.9rem;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .search-box input {
+    width: 100px;
+  }
+}
+/* Hamburger icon */
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  color: #000;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Checkbox hidden */
+#menu-toggle {
+  display: none;
+}
+
+/* Hamburger icon */
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  color: #000;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Checkbox hidden */
+#menu-toggle {
+  display: none;
+}
+
+/* Responsive sidebar for mobile */
+@media (max-width: 768px) {
+  .navbar {
+    position: relative;
+    flex-wrap: wrap;
+  }
+
+  .menu-icon {
+    display: block;
+    position: absolute;
+    right: 20px;
+    top: 25px;
+    z-index: 1001;
+  }
+
+  /* Hide nav-links by default */
+  .nav-links {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    right: -100%;
+    background: #f76f00;
+    width: 60%;
+    height: calc(100vh - 70px);
+    padding-top: 20px;
+    transition: right 0.3s ease;
+    border-left: 2px solid #000;
+    box-shadow: -4px 0 10px rgba(0,0,0,0.4);
+    z-index: 1000;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 15px 20px;
+    border-bottom: 1px solid rgba(0,0,0,0.2);
+    font-size: 18px;
+  }
+
+  /* Show nav-links when checkbox is checked */
+  #menu-toggle:checked ~ .nav-links {
+    right: 0;
+  }
+
+  /* Search box position */
+  .search-box {
+    width: 100%;
+    justify-content: center;
+    margin-top: 15px;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+  <div class="logo">
+    <img src="pngegg.png" alt="Logo">
+  </div>
+
+  <!-- Hamburger icon -->
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <div class="search-box">
+    <input type="text" placeholder="Search...">
+    <button>Search</button>
+  </div>
+</nav>
+
+  <div class="about-container">
+    <h1>ABOUT OUR FAN PAGE</h1>
+    <p>
+     <h2>Our Intention</h2>aruto[a] is a Japanese manga series written and illustrated by Masashi Kishimoto. It tells the story of Naruto Uzumaki, a young, socially isolated ninja who seeks recognition from his peers and dreams of becoming the Hokage, the leader of his village. The story is told in two parts: the first is set in Naruto's pre-teen years (volumes 1–27), and the second in his teens (volumes 28–72). The series is based on two one-shot manga by Kishimoto: Karakuri (1995), which earned Kishimoto an honorable mention in Shueisha's monthly Hop Step Award the following year, and Naruto (1997).
+
+Naruto was serialized in Shueisha's shōnen manga magazine Weekly Shōnen Jump from September 1999 to November 2014, with its 700 chapters collected in 72 tankōbon volumes. Viz Media licensed the manga for North American production and serialized Naruto in their digital Weekly Shonen Jump magazine. The manga was adapted into two anime television series by Pierrot and Aniplex, which ran from October 2002 to March 2017 on TV Tokyo. Pierrot also produced 11 animated films and 12 original video animations (OVAs). The franchise additionally includes light novels, video games, and trading cards. The story continues in Boruto, where Naruto's son Boruto Uzumaki creates his own ninja path as opposed to of following his father's.
+
+Naruto is one of the best-selling manga series of all time, having 250 million copies in circulation worldwide. It has become one of Viz Media's best-selling manga series; their English translations of the volumes have appeared on USA Today and The New York Times's bestseller list several times, and the seventh volume won a Quill Award in 2006. Naruto has been praised for its character development, storylines, and action sequences, though some felt the latter slowed the story down. Critics noted that the manga, which contains coming-of-age themes, often incorporates cultural references to Japanese mythology and Confucianism.
+
+Plot</p>
+<p>
+    <h2>About This Page</h2>The Naruto anime story follows Naruto Uzumaki, an orphan ninja from the Village Hidden in the Leaves who wants to become the leader, or Hokage, and be recognized by others. Because a powerful demon fox was sealed inside him at birth to save the village, he is shunned by many. The story explores his journey of becoming stronger through various challenges, building friendships, and facing threats, particularly the rivalry with his friend and teammate Sasuke Uchiha. 
+Naruto's goal: As a mischievous outcast, Naruto's main goal is to become the Hokage to gain the respect he never had. He is driven by a strong will and the desire to be accepted, and he inspires those around him with his perseverance.
+The Nine-Tailed Fox: The 9-tailed fox demon that attacked the village was sealed inside Naruto at birth by his father, the 4th Hokage. This is a secret that makes him an object of fear and disdain for many villagers.
+Key relationships: The series focuses heavily on Naruto's relationships, particularly with his teammate Sasuke Uchiha and Sakura Haruno.
+Sasuke Uchiha: Sasuke is driven by a quest for revenge against his brother for murdering his clan. As he seeks more power, he eventually defects from the village to join the villain Orochimaru, which sets up a major conflict for Naruto, who tries to prevent his friend from falling to darkness.
+Major threats: As the series progresses, Naruto and his fellow ninjas face various threats to their village and the world, such as the organization known as Akatsuki, which seeks to capture all the tailed beasts, including the one inside Naruto.
+Themes: The story centers on themes of friendship, family, and the struggle between revenge and p
+<p>
+    <h2>How we Work</h2>What to include
+Your story: Tell the story of your company, including the problem you set out to solve and your journey to finding a solution.
+Mission and values: Clearly state your company's mission and core values to attract customers who share them.
+Team and people: Introduce the founders and team members with photos to humanize the business and build credibility.
+What you do: Explain what you do and the solutions you offer, focusing on how you improve your customers' lives.
+Social proof: Include elements like customer testimonials, awards, or certifications to validate your credentials.
+Visuals: Use high-quality images, videos, or even infographics to make the page more engaging and dynamic.
+Call to action (CTA): End with a clear next step, whether it's encouraging a purchase, an email subscription, or exploring other parts of the website. 
+Tips for success
+Focus on the customer: While it's an "about" page, the focus should be on the customer and how the business benefits them.
+Be authentic: Maintain a tone that is genuine and authentic to your brand's overall identity.
+Keep it concise: Get straight to the point with key information, using visuals to break up text and keep readers engaged.
+Make it creative: Don't be afraid to use a creative format to grab attention and stand out from competitors. 
+
+</p>
+    </p>
+  </div>
+  <footer>
+  <div class="footer-container">
+    <div class="footer-links">
+      <a href="#">Home</a>
+      <a href="#">Contact Us</a>
+    </div>
+
+    <div class="footer-info">
+      <p>Email: <a href="mailto:narutofan@konoha.com">mohammadhossain6x9@gmail.com</a></p>
+      <p>Phone: <a href="tel:+880123456789">01784829135</a></p>
+    </div>
+  </div>
+
+  <p class="footer-credit">© 2025 Mohammad Sultan Hossain. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
